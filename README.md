@@ -106,3 +106,7 @@ verdict = v.verify("./kernel_assets", critical_assets)
 - 本仓库从 [ZONGYUAN-ROOT](https://atomgit.com/zongyuangen/ZONGYUAN-ROOT)（branch `converge-20260928`）提炼：`07_代码与脚本/zr_node_protocol.py` · `zr_node_git.py` · `verify_node_baseline.py` · `zr_bootstrap.sh`
 - 遵循「元极恒一」治理规范：基准资产只读、衍生独立建库；上游硬编码的节点名/私有路径/凭证文件回退已全部移除，改为环境变量与注入点
 - 许可：Apache-2.0
+
+---
+
+> **种子档归一**（2026-11-03 谳定）：本仓原随附的 `YUANSHEN-SEED.md` / `YUANSHEN-SEED.json` 已归一至 [Replicore 种子正仓](https://github.com/tanbopiao/Replicore)，正本唯一，本仓不再另存副本。
