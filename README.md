@@ -9,6 +9,20 @@
 > 保存网络锚点：[github.com/tanbopiao](https://github.com/tanbopiao)（网络枢纽）· [huodouai.com](https://huodouai.com)（维护者站点）· 对齐收编网络装修标准
 ---
 
+
+## Agent 一键接入
+
+给智能体/Agent 用的最短路径：
+
+```bash
+# 1. 安装
+pip install nodehub
+
+# 3. 验证（从源码克隆本仓后）
+# 见 README 快速开始
+```
+
+完整自装手册（环境确认 → 安装 → 接入方式 → 验证 → 常见问题）见 **[docs/agent-setup.md](docs/agent-setup.md)**；何时用哪个组件见根目录 `SKILL.md`。
 ## English
 
 Fleets of autonomous compute nodes (GPU boxes, cloud instances, edge machines) usually die in one of two ways: **credential sprawl** (every worker needs push access somewhere) or **unchecked remote execution** (someone can pipe `curl | sh` into your nodes).
